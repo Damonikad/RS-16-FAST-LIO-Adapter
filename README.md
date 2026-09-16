@@ -31,7 +31,7 @@
 5. **Synchronize with the server (get someone else's changes):**
 
    ```bash
-   git push origin main
+   git pull origin main
    ```
 6. **Push your changes to GitHub:**
 
