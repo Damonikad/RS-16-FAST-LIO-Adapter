@@ -5,9 +5,9 @@
 ### Main commands
 
 *  `git clone <url>` - Cloning (downloading) a remote repository to your PC;
-*  `git push` - Pushing your local commits to a remote repository;
-*  `git pull` - Getting changes from a remote repository and merging them with your local copy;
 *  `git commit -m "message"` - Committing changes. Saves the current state of files to the Git history.
+*  `git pull` - Getting changes from a remote repository and merging them with your local copy;
+*  `git push` - Pushing your local commits to a remote repository;
 
 ### Workflow
 
