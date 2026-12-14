@@ -1,0 +1,62 @@
+rosbag2_bagfile_information:
+  version: 9
+  storage_identifier: mcap
+  duration:
+    nanoseconds: 413146632666
+  starting_time:
+    nanoseconds_since_epoch: 1789137696238690732
+  message_count: 43612
+  topics_with_message_count:
+    - topic_metadata:
+        name: /fix
+        type: sensor_msgs/msg/NavSatFix
+        serialization_format: cdr
+        offered_qos_profiles:
+          []
+        type_description_hash: ""
+      message_count: 1654
+    - topic_metadata:
+        name: /imu/data
+        type: sensor_msgs/msg/Imu
+        serialization_format: cdr
+        offered_qos_profiles:
+          []
+        type_description_hash: ""
+      message_count: 32029
+    - topic_metadata:
+        name: /gnss_poser
+        type: geometry_msgs/msg/PoseWithCovariance
+        serialization_format: cdr
+        offered_qos_profiles:
+          []
+        type_description_hash: ""
+      message_count: 1655
+    - topic_metadata:
+        name: /twist
+        type: geometry_msgs/msg/TwistStamped
+        serialization_format: cdr
+        offered_qos_profiles:
+          []
+        type_description_hash: ""
+      message_count: 4137
+    - topic_metadata:
+        name: /lidar_top/points
+        type: sensor_msgs/msg/PointCloud2
+        serialization_format: cdr
+        offered_qos_profiles:
+          []
+        type_description_hash: ""
+      message_count: 4137
+  compression_format: ""
+  compression_mode: ""
+  relative_file_paths:
+    - rosbag_20260911_174135_0.mcap
+  files:
+    - path: rosbag_20260911_174135_0.mcap
+      starting_time:
+        nanoseconds_since_epoch: 1789137696238690732
+      duration:
+        nanoseconds: 413146632666
+      message_count: 87224
+  custom_data: ~
+  ros_distro: jazzy

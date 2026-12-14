@@ -1,0 +1,46 @@
+/**:
+  ros__parameters:
+    # Wall-clock timer dispatch; the estimator uses sensor header timestamps.
+    use_sim_time: false
+    feature_extract_enable: false
+    point_filter_num: 4
+    max_iteration: 4
+    filter_size_surf: 0.5
+    filter_size_map: 0.5
+    cube_side_length: 1000.0
+    runtime_pos_log_enable: false
+    common:
+      lid_topic: /velodyne_points
+      imu_topic: /imu_fixed
+      time_sync_en: false
+      time_offset_lidar_to_imu: 0.0
+    preprocess:
+      lidar_type: 2
+      scan_line: 16
+      timestamp_unit: 0
+      scan_rate: 10
+      blind: 1.0
+    mapping:
+      acc_cov: 0.5
+      gyr_cov: 0.1
+      b_acc_cov: 0.0001
+      b_gyr_cov: 0.0001
+      fov_degree: 360.0
+      det_range: 200.0
+      # Uncalibrated initial assumption; no automatic estimate is claimed.
+      extrinsic_est_en: false
+      extrinsic_T: [0.0, 0.0, 0.0]
+      extrinsic_R: [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0]
+    publish:
+      path_en: true
+      scan_publish_en: true
+      dense_publish_en: false
+      scan_bodyframe_pub_en: false
+    # The runner overrides these two paths for each new run.
+    map_file_path: /tmp/rs16_unused_map.pcd
+    pcd_save:
+      pcd_save_en: true
+      interval: -1
+    traj_save:
+      traj_save_en: true
+      traj_file_path: /tmp/rs16_unused_trajectory.txt
